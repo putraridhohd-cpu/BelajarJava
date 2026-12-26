@@ -151,15 +151,12 @@ Buatlah program Java di dalam package com.tutorial dengan class Main yang menamp
 
 Ketentuan wajib:
 
-Judul kartu dicetak menggunakan println.
+* Judul kartu dicetak menggunakan println.
+* Label dan isi Nama serta Jurusan digabung dalam satu baris menggunakan print (dan/atau \n untuk pindah baris).
+* Angkatan dan Skor Latihan dicetak menggunakan printf dengan placeholder %d.
+* Tambahkan satu baris penutup di paling bawah yang membuktikan alur eksekusi berjalan dari atas ke bawah.
 
-Label dan isi Nama serta Jurusan digabung dalam satu baris menggunakan print (dan/atau \n untuk pindah baris).
-
-Angkatan dan Skor Latihan dicetak menggunakan printf dengan placeholder %d.
-
-Tambahkan satu baris penutup di paling bawah yang membuktikan alur eksekusi berjalan dari atas ke bawah.
-
-Hasil Output yang Diharapkan
+### Hasil Output yang Diharapkan
 ```
 === KARTU PROFIL MAHASISWA ===
 Nama: Andi Pratama | Jurusan: Teknik Informatika
