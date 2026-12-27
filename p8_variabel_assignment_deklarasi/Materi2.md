@@ -436,16 +436,4 @@ Skor uji coba terbaru : 95
 Tingkat: 2 | Bab: 9 | Target: 5 soal | Skor: 95
 ```
 
-### Checklist Pengecekan Mandiri
-
-- [ ] Nama file dan nama public class sama persis (`PraktikumVariabel.java` / `public class PraktikumVariabel`).
-- [ ] Terdapat komentar multi-line `/* ... */` berisi identitas dan minimal satu komentar single-line `//` di tiap bagian utama (deklarasi, assignment, reassignment, output).
-- [ ] Tidak ada *reserved keyword* Java yang dipakai sebagai identifier, dan penamaan variabel menggunakan *camelCase*.
-- [ ] Variabel `tingkat` dan `nomorMateri` dibuat dengan deklarasi sekaligus nilai awal, sedangkan `targetLatihan` dan `skorLatihan` dideklarasikan terlebih dahulu baru diisi nilai di baris terpisah.
-- [ ] Proses reassignment `nomorMateri = 9;` dan `skorLatihan = 95;` **tidak** menulis ulang kata kunci `int`.
-- [ ] Semua statement diakhiri tanda titik koma `;`.
-- [ ] Tidak ada variabel yang dicetak sebelum mendapat assignment nilai.
-- [ ] Program menggunakan kombinasi `System.out.println`, `System.out.print`, `System.out.printf` (`%d`), dan escape sequence `\n`.
-- [ ] Bagian `[3] Ringkasan Data Terkini` dicetak dengan satu baris `System.out.printf` yang memanggil keempat variabel (`tingkat`, `nomorMateri`, `targetLatihan`, `skorLatihan`) sesuai nilai akhirnya.
-- [ ] Perataan tanda titik dua `:`, spasi, baris kosong, dan angka pada hasil run di konsol cocok 100% dengan output yang diharapkan.
-- [ ] Program berhasil dikompilasi dan dieksekusi tanpa error maupun warning variabel belum diinisialisasi.
+## Nilai praktikum = 88
