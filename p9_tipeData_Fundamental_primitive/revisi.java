@@ -36,7 +36,7 @@ public class revisi {
         // bagian 2: inspeksi kapasitas memori via wrapper class
         System.out.println("=== INSPEKSI KAPASITAS MEMORI ===");
         System.out.printf("%-7s | min: %d | max: %d | %d bytes (%d bit)\n",
-                "BYTE", Byte.MIN_VALUE, Byte.MAX_VALUE, Byte.BYTES, Byte.SIZE);
+             "BYTE", Byte.MIN_VALUE, Byte.MAX_VALUE, Byte.BYTES, Byte.SIZE);
         System.out.printf("%-7s | min: %d | max: %d | %d bytes (%d bit)\n",
                 "SHORT", Short.MIN_VALUE, Short.MAX_VALUE, Short.BYTES, Short.SIZE);
         System.out.printf("%-7s | min: %d | max: %d | %d bytes (%d bit)\n",
